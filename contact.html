@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | ISB</title>
+  <meta name="description" content="Contact the Institute of Sustainable Biodiversity - get in touch with our team in Warsaw, Poland.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Lato:wght@300;400;500;700&family=Playfair+Display:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION ===== -->
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="nav-brand">
+        <img src="images/logo.png" alt="ISB Logo">
+        <span>Institute of Sustainable Biodiversity</span>
+      </a>
+      <button class="nav-toggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about-us.html">About Us</a></li>
+        <li><a href="biospheres.html">Biospheres</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+        <li><a href="contact.html" class="nav-cta">Get Involved</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== CONTACT HERO IMAGE ===== -->
+  <section class="hero hero--small">
+    <img src="images/peaceful-lake.jpg" alt="Peaceful Lake" class="hero-bg">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <h1>Contact Us</h1>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT CONTENT ===== -->
+  <section class="section">
+    <div class="container">
+      <div class="contact-grid fade-in">
+
+        <!-- Left: Contact Information -->
+        <div class="contact-info">
+          <div class="contact-info-block">
+            <h3>Address</h3>
+            <p>Żurawia 6/12 lok.745<br>00-503 Warszawa, Poland</p>
+          </div>
+
+          <div class="contact-info-block">
+            <h3>Contact</h3>
+            <p>+48 668 666 000<br>info [at] isb [dot] eco</p>
+          </div>
+
+          <div class="contact-info-block">
+            <h3>Opening Hours</h3>
+            <p>
+              Mon – Fri: 8:30 am – 4:30 pm<br>
+              Saturday: Closed<br>
+              Sunday: Closed
+            </p>
+          </div>
+        </div>
+
+        <!-- Right: Contact Form -->
+        <div>
+          <!-- 
+            IMPORTANT: Replace the action URL with your Formspree endpoint.
+            1. Go to https://formspree.io and create a free account
+            2. Create a new form pointing to info@isb.eco
+            3. Replace mqeykzro below with the ID Formspree gives you
+          -->
+          <form id="contactForm" class="contact-form" action="https://formspree.io/f/mqeykzro" method="POST">
+            <div class="form-row">
+              <input type="text" name="firstName" placeholder="First Name" required>
+              <input type="text" name="lastName" placeholder="Last Name" required>
+            </div>
+            <input type="email" name="email" placeholder="Email" required>
+            <textarea name="message" placeholder="Message" required></textarea>
+            <button type="submit" class="btn btn--primary">Send</button>
+          </form>
+          <div class="form-success">Thanks for submitting! We'll be in touch soon.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-brand">
+        <img src="images/logo.png" alt="ISB Logo">
+        <span>Institute of Sustainable Biodiversity</span>
+      </div>
+      <p>Ph. +48 668 666 000 &nbsp;&nbsp; E. info [at] isb [dot] eco</p>
+      <p>Żurawia 6/12 lok.745 00-503 Warszawa, Poland</p>
+      <p>NIP: 7011165174 &nbsp; KRS: 0001058600 &nbsp; REGON: 526428245</p>
+      <div class="footer-divider"></div>
+      <p class="footer-copyright">&copy; 2023 Institute of Sustainable Biodiversity. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
